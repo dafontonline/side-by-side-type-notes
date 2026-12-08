@@ -1,0 +1,12 @@
+{
+  "$schema": "https://mintlify.com/schema.json",
+  "name": "Side by Side Type Notes",
+  "navigation": [
+    {
+      "group": "Guide",
+      "pages": [
+        "how-to-compare-fonts-like-a-designer:-test-strings,-real-content-and-five-quick-checks"
+      ]
+    }
+  ]
+}
